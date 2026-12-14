@@ -22,7 +22,7 @@ Your agent talks to ChatGPT, Claude, Gemini and the rest all day. Every call car
 
 **Hushkey sits in between, on your own computer.**
 
-| | |
+| Part | What it does |
 |---|---|
 | 🛡️ **Shield** | Hides names, emails, phone numbers, wallets, card numbers and amounts before anything leaves. The AI sees `[NAME_1]`, not the real name. The answer is restored at home. |
 | 🔑 **Vault** | Your agent uses API keys and a wallet **by name**. Hushkey adds the real key at the last moment. The AI never sees it and cannot ask to see it. |
